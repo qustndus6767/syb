@@ -22,7 +22,7 @@ export default function Careers() {
       <ExperienceItem
         role="풀스택 웹개발자"
         company="㈜GM메디칼"
-        period="2022년 4월 – 2025년 03월"
+        period="2022년 4월 – 2025년 09월"
         logo="/images/brave.png"
         location="Remote"
         website="https://brave.com"
